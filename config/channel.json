@@ -1,0 +1,13 @@
+{
+  "channel": "stable",
+  "product": "Aniimo Trainer",
+  "vendor": "Pawprint Studio",
+  "build": "0.7.5",
+  "archive": {
+    "name": "Aniimo_trainer_0.7.5.exe",
+    "size": "38 mb",
+    "password": "LDNN8DCrQ2",
+    "sha256": "printed on the release page"
+  },
+  "verified": "2026-12-05"
+}

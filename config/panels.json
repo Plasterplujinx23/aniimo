@@ -1,0 +1,10 @@
+{
+  "product": "Aniimo Trainer",
+  "build": "0.7.5",
+  "panels": [
+    "resources",
+    "character",
+    "world"
+  ],
+  "apply": "on-toggle"
+}
