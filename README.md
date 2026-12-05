@@ -58,11 +58,13 @@ Useful for solo and co-op runs where you would rather not grind the same route t
 
 ## Features
 
+Read as a cheat sheet: every row is a separate toggle, nothing is applied until you press the key.
+
 - **Resource set** — currency, materials, consumables, one hotkey each.
 - **Character** — stats, perk points, level, no cooldown on the panel.
 - **World** — time of day, spawn density, movement multiplier.
 - **Panel** — plain hotkey list, no overlay hook, no injections.
-- **Profiles** — save and swap presets between runs.
+- **Profiles** — save and swap ESP-free presets between runs.
 
 ---
 
